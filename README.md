@@ -1,53 +1,43 @@
-# 👋 Hi, I'm Tanzim Rahman
+# Tanzim Rahman
 
-I'm a future software engineer currently doing my Master's in Software Engineering at [Memorial University (MUN)](https://www.mun.ca). I love building meaningful projects with clean, modern web technologies.
+Software Engineer and MASc candidate in Software Engineering at [Memorial University of Newfoundland](https://www.mun.ca). Experienced in full-stack web development, backend architecture, and automated software testing.
 
-[🌐 tanzim-rahman.com](https://tanzim-rahman.com)
-
----
-
-## 🎓 Education
-
-- **MASc in Software Engineering** *(Started from Sept 2025)*  
-  Memorial University of Newfoundland, Canada  
-- **BSc in Computer Science**  
-  [BRAC University], Bangladesh 
+[tanzim-rahman.com](https://tanzim-rahman.com) · [LinkedIn](https://www.linkedin.com/in/tanzim-rahman08) · [tanzimr@mun.ca](mailto:tanzimr@mun.ca)
 
 ---
 
-## 🛠️ Skills
+### Technical Skills
 
-**Frontend:**  
-HTML · CSS · JavaScript · React · Tailwind CSS · Bootstrap · JQuery   
-
-**Backend:**  
-Node.js · Express.js · MongoDB  · Python · PHP
-
-**Other:**  
-Git · GitHub · REST API · WordPress · Figma   
+- **Languages:** JavaScript, TypeScript, Python, PHP, SQL, HTML/CSS
+- **Frontend:** React, Next.js, Tailwind CSS, Bootstrap
+- **Backend:** Node.js, Express, Flask, Laravel, REST APIs
+- **Databases & ORM:** PostgreSQL, MySQL, MongoDB, TypeORM, Supabase, Firebase
+- **Testing & Security:** Pytest, Vitest, Jest, AST/CFG Fuzzing, Cryptography (RSA-OAEP)
+- **Tools & CMS:** Git, Docker, Vercel, WordPress, WooCommerce
 
 ---
 
-## 🧩 Recent Projects
+### Selected Projects
 
-- **Notes App (MERN Stack)**  
-  Markdown support · JWT Auth · CRUD · Responsive UI
+- **[AI-Powered Blogging Platform](https://github.com/rahmantanzim/fullstack-ai-blog)** ([Live](https://fullstack-ai-blog-eta.vercel.app))  
+  `React` · `Node.js` · `Express` · `MongoDB` · `Tailwind CSS` · `Gemini API`  
+  Full-stack MERN publishing platform with JWT authentication, an admin dashboard, and AI-assisted article drafting.
 
-- **Heritage Archives (WordPress Site)**  
-  Custom archive for historical documents and photographs  
-  [Live site coming soon]
+- **[Swipe-Based Behavioral 2FA System](https://github.com/Danmallan/Swipe-Based-2FA-Dashboard)**  
+  `Python` · `scikit-learn` · `React` · `Android` · `Firebase` · `Pytest` · `Vitest`  
+  Continuous mobile authentication system using SVM and KNN classifiers to verify users via touchscreen swipe dynamics, backed by 232 automated tests.
 
-- **Encrypted Chat (Python CLI)**  
-  Peer-to-peer messaging with RSA-based public key encryption, a project for my master's course 'Computer Software Fundamentals'
+- **[HTML & JSON Parser Fuzzing Tools](https://github.com/rahmantanzim/cfg-html-fuzzer)**  
+  `Python` · `AST` · `CFG Fuzzing` · `Software Verification`  
+  Automated grammar and AST mutation fuzzers built to stress-test parser exception handling and uncover Denial of Service (DoS) vulnerabilities.
 
----
-
-## 📫 Let's Connect
-
-I'm open to collaboration, freelance work, and internships in full-stack development or research-based software projects.
-
-- **Email: tanzimr@mun.ca** 
-- **LinkedIn:** [linkedin.com/in/tanzim-rahman08](https://www.linkedin.com/in/tanzim-rahman08)
-- **GitHub:** [github.com/rahmantanzim](https://github.com/rahmantanzim)
+- **[Secure E2E Encrypted Chat](https://github.com/rahmantanzim/python-cryptography-chat)**  
+  `Python` · `Flask-SocketIO` · `RSA-OAEP`  
+  Real-time messaging application with client-side public-key encryption and socket communication.
 
 ---
+
+### Education
+
+- **MASc in Software Engineering** — Memorial University of Newfoundland, Canada *(2025 – Present)*
+- **BSc in Computer Science** — BRAC University, Bangladesh
