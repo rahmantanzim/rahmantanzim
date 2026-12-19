@@ -1,43 +1,61 @@
-# Tanzim Rahman
+# Hi, I'm Tanzim 👋
 
-Software Engineer and MASc candidate in Software Engineering at [Memorial University of Newfoundland](https://www.mun.ca). Experienced in full-stack web development, backend architecture, and automated software testing.
+Full-stack developer in St. John's, NL. I spent four years building client websites at a small agency in Dhaka, and I'm now doing a MASc in Software Engineering at Memorial University.
+
+These days I mostly work in **Python, TypeScript and PostgreSQL**, and I like the messy-data problems most people skip.
+
+📍 St. John's, NL · Canadian PR · Open to Winter 2027 internships and full-time roles in Canada (on-site, remote, or relocating)
 
 [tanzim-rahman.com](https://tanzim-rahman.com) · [LinkedIn](https://www.linkedin.com/in/tanzim-rahman08) · [tanzimr@mun.ca](mailto:tanzimr@mun.ca)
 
 ---
 
-### Technical Skills
+### What I'm working on
 
-- **Languages:** JavaScript, TypeScript, Python, PHP, SQL, HTML/CSS
-- **Frontend:** React, Next.js, Tailwind CSS, Bootstrap
-- **Backend:** Node.js, Express, Flask, Laravel, REST APIs
-- **Databases & ORM:** PostgreSQL, MySQL, MongoDB, TypeORM, Supabase, Firebase
-- **Testing & Security:** Pytest, Vitest, Jest, AST/CFG Fuzzing, Cryptography (RSA-OAEP)
-- **Tools & CMS:** Git, Docker, Vercel, WordPress, WooCommerce
+**[Heritage Archives Catalogue](https://github.com/rahmantanzim/heritage-archives-catalogue)**: a volunteer project for a historical archive in Bangladesh with 30,000+ periodicals, books and posters. Its catalogue lived in 13 old files, each with a different layout, and much of the Bengali text used a pre-Unicode encoding (Bijoy).
 
----
+- Turned all 13 files into one clean PostgreSQL database with a Python pipeline
+- Fixed an open-source Bijoy-to-Unicode converter that crashed and put characters in the wrong place (98% accurate on 200 hand-checked cells)
+- Flags problems like duplicate IDs for a person to review instead of silently dropping rows, and keeps every original value
+- Search API over Bengali and English text, with tests running against a real PostgreSQL database in GitHub Actions
+- Runs locally with one Docker command
 
-### Selected Projects
-
-- **[AI-Powered Blogging Platform](https://github.com/rahmantanzim/fullstack-ai-blog)** ([Live](https://fullstack-ai-blog-eta.vercel.app))  
-  `React` · `Node.js` · `Express` · `MongoDB` · `Tailwind CSS` · `Gemini API`  
-  Full-stack MERN publishing platform with JWT authentication, an admin dashboard, and AI-assisted article drafting.
-
-- **[Swipe-Based Behavioral 2FA System](https://github.com/Danmallan/Swipe-Based-2FA-Dashboard)**  
-  `Python` · `scikit-learn` · `React` · `Android` · `Firebase` · `Pytest` · `Vitest`  
-  Continuous mobile authentication system using SVM and KNN classifiers to verify users via touchscreen swipe dynamics, backed by 232 automated tests.
-
-- **[HTML & JSON Parser Fuzzing Tools](https://github.com/rahmantanzim/cfg-html-fuzzer)**  
-  `Python` · `AST` · `CFG Fuzzing` · `Software Verification`  
-  Automated grammar and AST mutation fuzzers built to stress-test parser exception handling and uncover Denial of Service (DoS) vulnerabilities.
-
-- **[Secure E2E Encrypted Chat](https://github.com/rahmantanzim/python-cryptography-chat)**  
-  `Python` · `Flask-SocketIO` · `RSA-OAEP`  
-  Real-time messaging application with client-side public-key encryption and socket communication.
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Docker` `GitHub Actions` `pytest`
 
 ---
 
-### Education
+### Other projects
 
-- **MASc in Software Engineering** — Memorial University of Newfoundland, Canada *(2025 – Present)*
-- **BSc in Computer Science** — BRAC University, Bangladesh
+| Project | What it does | Stack |
+|---|---|---|
+| **Winter Disruption Assistant** *(MASc capstone, team of 3, private repo)* | Matches winter closure and outage notices in St. John's to a user's tasks and suggests a new plan. It only changes the calendar after the user approves. I built the community incident reports, the admin health panel, and conflict checks so two open tabs can't overwrite each other. | Python, React, TypeScript, PostgreSQL, OpenAI API |
+| **[Parser Fuzzing Tools](https://github.com/rahmantanzim/cfg-html-fuzzer)** | A grammar-based HTML fuzzer. It crashed a test parser 525 times in 1,000 runs, while random mutation never crashed it once. | Python, coverage.py |
+| **[Swipe-Based 2FA](https://tanzim-rahman.com)** *(team of 3)* | An Android app that checks who is swiping using SVM and KNN models. I built the live React dashboard and its 43 Vitest tests. | React, Vitest, Python, scikit-learn, Firebase |
+| **[AI Blog Platform](https://github.com/rahmantanzim/fullstack-ai-blog)** · [Live](https://fullstack-ai-blog-sigma.vercel.app) | A MERN blog where admins get a first draft from Gemini, edit it, and publish. Includes JWT login and comment approval. | React, Node.js, Express, MongoDB |
+
+---
+
+### How I like to build
+
+- **Never lose the original data.** Clean it, but keep what came in so any change can be traced.
+- **Test against the real thing.** If the app uses PostgreSQL, the tests use PostgreSQL too.
+- **Make it easy to run.** One command, a clear README, and no "works on my machine."
+
+---
+
+### Tools I use
+
+**Languages:** Python, TypeScript, JavaScript, SQL, PHP
+**Backend:** FastAPI, SQLAlchemy, Alembic, Node.js, Express, Laravel
+**Frontend:** React, Next.js, Tailwind CSS, TanStack Query
+**Data:** PostgreSQL, MySQL, MongoDB, Supabase
+**Testing & DevOps:** pytest, Vitest, Jest, Docker, GitHub Actions
+**Also:** WordPress and WooCommerce (12 client sites shipped at HYPE)
+
+---
+
+### Background
+
+- **MASc, Software Engineering**, Memorial University of Newfoundland (expected Apr 2027)
+- **BSc, Computer Science**, BRAC University
+- **Web Developer, HYPE (Dhaka), 2018–2022.** One of two developers. I ran client projects from the first call to launch, including an ASUS review campaign site in Laravel and a contest site that handled 3,000 registrations in two weeks.
